@@ -2,9 +2,9 @@
 
 Aplicativo Shiny que sorteia o delineamento de plantio de pomares de sementes florestais e gera o mapa, a caderneta de campo e uma estimativa do tamanho efetivo (Ne).
 
-**App online:** [preencher com o endereço público]
+**App online:** <https://rko-pomares.share.connect.posit.cloud>
 
-> Rascunho. Os trechos entre colchetes precisam ser preenchidos pelos autores.
+**Código-fonte:** <https://github.com/rko-code/pomares>
 
 ## O que o app faz
 
@@ -94,9 +94,9 @@ Versões mínimas: shiny 1.6.0 e ggplot2 3.4.0. O app foi testado com R 4.3.3, s
 
 ## Como citar
 
-[Preencher. Sugestão de formato:]
+> Oliveira, R. K.; Higa, A. R. (2026). *Delineamentos para Pomares*: aplicativo para o delineamento de pomares de sementes florestais. Versão 1.0.0. Disponível em: <https://rko-pomares.share.connect.posit.cloud>. Acesso em: [data do acesso].
 
-> Oliveira, R. K.; Higa, A. R. ([ano]). *Delineamentos para Pomares*: aplicativo para o delineamento de pomares de sementes florestais. Disponível em: [endereço]. Acesso em: [data].
+Os dados de citação também estão no arquivo [CITATION.cff](CITATION.cff); no GitHub, use o botão "Cite this repository".
 
 ## Licença
 

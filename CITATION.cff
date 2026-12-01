@@ -22,6 +22,7 @@ version: "1.0.0"
 date-released: "2026-12-01"
 license: MIT
 repository-code: "https://github.com/rko-code/pomares"
+url: "https://rko-pomares.share.connect.posit.cloud"
 keywords:
   - pomar de sementes
   - delineamento experimental
