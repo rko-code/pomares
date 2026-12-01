@@ -1,5 +1,7 @@
 # Delineamentos para Pomares
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24733301.svg)](https://doi.org/10.5281/zenodo.24733301)
+
 Aplicativo Shiny que sorteia o delineamento de plantio de pomares de sementes florestais e gera o mapa, a caderneta de campo e uma estimativa do tamanho efetivo (Ne).
 
 **App online:** <https://rko-pomares.share.connect.posit.cloud>
@@ -94,7 +96,9 @@ Versões mínimas: shiny 1.6.0 e ggplot2 3.4.0. O app foi testado com R 4.3.3, s
 
 ## Como citar
 
-> Oliveira, R. K.; Higa, A. R. (2026). *Delineamentos para Pomares*: aplicativo para o delineamento de pomares de sementes florestais. Versão 1.0.0. Disponível em: <https://rko-pomares.share.connect.posit.cloud>. Acesso em: [data do acesso].
+> Oliveira, R. K.; Higa, A. R. (2026). *Delineamentos para Pomares*: aplicativo para o delineamento de pomares de sementes florestais. Versão 1.0.0. Zenodo. DOI: [10.5281/zenodo.24733302](https://doi.org/10.5281/zenodo.24733302). Disponível em: <https://rko-pomares.share.connect.posit.cloud>. Acesso em: [data do acesso].
+
+O DOI acima identifica a versão 1.0.0. O DOI [10.5281/zenodo.24733301](https://doi.org/10.5281/zenodo.24733301) reúne todas as versões e aponta sempre para a mais recente.
 
 Informe a versão usada, mostrada no rodapé do app: o código do sorteio só garante o mesmo delineamento na mesma versão do app.
 

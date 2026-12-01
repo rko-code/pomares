@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Se usar este aplicativo, cite-o conforme os dados abaixo."
+message: "Se usar este aplicativo, por favor cite-o."
 type: software
 title: "Delineamentos para Pomares: aplicativo para o delineamento de pomares de sementes florestais"
 abstract: >-
@@ -23,6 +23,7 @@ authors:
 version: "1.0.0"
 date-released: "2026-12-01"
 license: MIT
+doi: 10.5281/zenodo.24733301
 repository-code: "https://github.com/rko-code/pomares"
 url: "https://rko-pomares.share.connect.posit.cloud"
 keywords:
