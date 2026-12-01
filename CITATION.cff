@@ -16,8 +16,10 @@ abstract: >-
 authors:
   - family-names: "Oliveira"
     given-names: "Rafael Kuster de"
+    affiliation: "Universidade de Vassouras"
   - family-names: "Higa"
     given-names: "Antonio R."
+    affiliation: "Universidade Federal do Paraná"
 version: "1.0.0"
 date-released: "2026-12-01"
 license: MIT

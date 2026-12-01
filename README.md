@@ -106,7 +106,7 @@ Código distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
 
 ## Autores
 
-Desenvolvido por Rafael Kuster de Oliveira e Antonio R. Higa.
+Desenvolvido por Rafael Kuster de Oliveira (Universidade de Vassouras) e Antonio R. Higa (Universidade Federal do Paraná).
 
 Contato: dúvidas, erros e sugestões podem ser enviados pelas [issues do repositório](https://github.com/rko-code/pomares/issues).
 
