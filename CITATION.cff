@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Se usar este aplicativo, cite-o conforme os dados abaixo."
 type: software
-title: "Delineamentos para Pomares"
+title: "Delineamentos para Pomares: aplicativo para o delineamento de pomares de sementes florestais"
 abstract: >-
   Aplicativo Shiny que sorteia o delineamento de plantio de pomares de
   sementes florestais: blocos completos com uma árvore de cada família (ou

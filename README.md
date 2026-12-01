@@ -45,7 +45,7 @@ Códigos com mais de 8 caracteres não cabem nas células do mapa. Nesse caso o 
 
 Cada bloco começa com uma permutação aleatória das famílias. Em seguida, o algoritmo troca árvores de lugar dentro do próprio bloco até não restar nenhum par da mesma família dentro do raio de exclusão. Os blocos são numerados da esquerda para a direita e de cima para baixo.
 
-O limite é de 100.000 posições por delineamento.
+Cada bloco pode ter de 4 a 200 linhas e de 4 a 200 colunas, e o pomar, de 1 a 20 blocos em cada sentido, até o limite de 100.000 posições por delineamento.
 
 ### Tamanho efetivo (Ne)
 
@@ -90,11 +90,13 @@ renv::restore()
 shiny::runApp()
 ```
 
-Versões mínimas: shiny 1.6.0 e ggplot2 3.4.0. O app foi testado com R 4.3.3, shiny 1.8.0 e ggplot2 3.4.4 e 4.0.4.
+Versões mínimas: shiny 1.6.0 e ggplot2 3.4.0. O app foi testado com R 4.3.3, shiny 1.8.0 e ggplot2 3.4.4 e 4.0.4. A versão publicada usa as versões registradas em `renv.lock`: R 4.5.1, shiny 1.14.0 e ggplot2 4.0.4.
 
 ## Como citar
 
 > Oliveira, R. K.; Higa, A. R. (2026). *Delineamentos para Pomares*: aplicativo para o delineamento de pomares de sementes florestais. Versão 1.0.0. Disponível em: <https://rko-pomares.share.connect.posit.cloud>. Acesso em: [data do acesso].
+
+Informe a versão usada, mostrada no rodapé do app: o código do sorteio só garante o mesmo delineamento na mesma versão do app.
 
 Os dados de citação também estão no arquivo [CITATION.cff](CITATION.cff); no GitHub, use o botão "Cite this repository".
 

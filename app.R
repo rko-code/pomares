@@ -1,4 +1,6 @@
 # Delineamentos para Pomares - Higa
+# Autores: Rafael Kuster de Oliveira e Antonio R. Higa.
+# Licenca MIT (arquivo LICENSE). Codigo-fonte: https://github.com/rko-code/pomares
 # Rodar com shiny::runApp("caminho/para/a/pasta").
 # Requer shiny >= 1.6.0 e ggplot2 >= 3.4.0.
 library(shiny)
@@ -10,6 +12,11 @@ library(colorspace)
 library(shinycssloaders)
 library(shinyFeedback)
 library(hover)
+
+# Versao mostrada no rodape. Atualizar junto com CITATION.cff e README.md a
+# cada nova versao publicada.
+VERSAO_APP <- "1.0.0"
+URL_CODIGO <- "https://github.com/rko-code/pomares"
 
 # Limite de arvores por delineamento. Acima disso o desenho do mapa demora
 # demais e trava o app para os outros usuarios.
@@ -951,7 +958,7 @@ ui <- fluidPage(
               "parentesco entre matrizes reduzem o Ne."),
       tags$li("Não é o Ne das sementes colhidas, que depende também das ",
               "diferenças de florescimento e de produção entre as árvores e do ",
-              "pólen vindo de fora do pomar."),
+              "pólen vindo de fora do pomar (Lindgren e Mullin, 1998)."),
       tags$li("As faixas de 75 e 150 vêm de Vencovsky (1987), que analisa um ",
               "loco por vez. Ne = 75 dá boa margem de segurança contra a perda ",
               "de um alelo com frequência de 5%. Para um alelo a 1%, seriam ",
@@ -973,13 +980,30 @@ ui <- fluidPage(
               "espaçamento, relevo e manejo ficam por conta de quem planeja o ",
               "pomar.")
     ),
-    h3("Referência"),
+    h3("Referências"),
+    tags$p(HTML(paste(
+      "Chaloupková, K.; Stejskal, J.; El-Kassaby, Y. A.; Lstib&#367;rek, M. (2016).",
+      "Optimum neighborhood seed orchard design. Tree Genetics &amp; Genomes,",
+      "12(6), 105."
+    ))),
+    tags$p("Lindgren, D.; Mullin, T. J. (1998). Relatedness and status number ",
+           "in seed orchard crops. Canadian Journal of Forest Research, 28(2), ",
+           "276-283."),
+    tags$p(HTML(paste(
+      "Lstib&#367;rek, M.; El-Kassaby, Y. A. (2010). Minimum-inbreeding seed",
+      "orchard design. Forest Science, 56(6), 603-608."
+    ))),
     tags$p("Vencovsky, R. (1987). Tamanho efetivo populacional na coleta e ",
            "preservação de germoplasmas de espécies alógamas. IPEF, n. 35, ",
            "p. 79-84.")
   ),
   tags$footer(
     "Desenvolvido por Rafael Kuster de Oliveira e Antonio R. Higa.",
+    tags$br(),
+    paste0("Versão ", VERSAO_APP, " · "),
+    tags$a("Código-fonte e como citar", href = URL_CODIGO, target = "_blank",
+           rel = "noopener"),
+    " · Licença MIT",
     class = "developer-credit"
   )
 )
