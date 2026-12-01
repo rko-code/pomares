@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Se usar este aplicativo, cite-o conforme os dados abaixo."
+type: software
+title: "Delineamentos para Pomares"
+abstract: >-
+  Aplicativo Shiny que sorteia o delineamento de plantio de pomares de
+  sementes florestais: blocos completos com uma árvore de cada família (ou
+  clone) por bloco e uma distância mínima entre árvores da mesma família.
+  Gera o mapa de plantio, a caderneta de campo e uma estimativa do tamanho
+  efetivo (Ne) máximo no plantio.
+  English: a Shiny app, in Portuguese, that randomizes planting layouts for
+  forest tree seed orchards: complete blocks with one tree per family (or
+  clone) per block and a minimum distance between trees of the same family.
+  It exports a planting map and a field book and reports the maximum
+  effective population size (Ne) at planting.
+authors:
+  - family-names: "Oliveira"
+    given-names: "Rafael Kuster de"
+  - family-names: "Higa"
+    given-names: "Antonio R."
+version: "1.0.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/rko-code/pomares"
+keywords:
+  - pomar de sementes
+  - delineamento experimental
+  - melhoramento florestal
+  - tamanho efetivo populacional
+  - seed orchard design
+  - forest tree breeding
+  - effective population size
+  - Shiny
+  - R

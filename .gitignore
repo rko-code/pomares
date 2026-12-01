@@ -1,0 +1,14 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+
+# Registros locais de publicacao (shinyapps.io / Connect)
+rsconnect/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
